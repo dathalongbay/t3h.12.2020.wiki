@@ -5,3 +5,4 @@
 ### ngày 5 : https://youtu.be/4CsorEWUxLE
 ### ngày 6 : https://youtu.be/w1o7wjGq1DY
 ### ngay 7 : https://youtu.be/MPVIGgaEkOU
+### ngày 8 : https://youtu.be/eyHozyvoSGQ
