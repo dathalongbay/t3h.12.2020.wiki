@@ -7,3 +7,4 @@
 ### ngay 7 : https://youtu.be/MPVIGgaEkOU
 ### ngày 8 : https://youtu.be/eyHozyvoSGQ
 ### ngày 9 : https://youtu.be/Li4EgpRlnQM
+### ngày 10 : https://www.youtube.com/watch?v=1pLoDUplJmE
