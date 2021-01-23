@@ -8,3 +8,4 @@
 ### ngày 8 : https://youtu.be/eyHozyvoSGQ
 ### ngày 9 : https://youtu.be/Li4EgpRlnQM
 ### ngày 10 : https://www.youtube.com/watch?v=1pLoDUplJmE
+### ngày 11 : https://youtu.be/Ty4cJfxyyQU
