@@ -9,3 +9,6 @@
 ### ngày 9 : https://youtu.be/Li4EgpRlnQM
 ### ngày 10 : https://www.youtube.com/watch?v=1pLoDUplJmE
 ### ngày 11 : https://youtu.be/Ty4cJfxyyQU
+
+### ngày 14 : https://www.youtube.com/watch?v=Ffs1L3IavhE
+### ngày 15 : học photoshop không có record
