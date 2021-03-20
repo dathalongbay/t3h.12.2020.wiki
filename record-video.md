@@ -12,3 +12,4 @@
 
 ### ngày 14 : https://www.youtube.com/watch?v=Ffs1L3IavhE
 ### ngày 15 : học photoshop không có record
+### ngày 16 : https://www.youtube.com/watch?v=4QfAkBsxxyQ
