@@ -16,3 +16,4 @@
 ### ngày 17 : https://youtu.be/VbmcwlgW5oY
 ### ngay 18 : video lỗi
 ### ngày 19 : https://www.youtube.com/watch?v=A8GokjqIUgk
+### ngày 20 : https://www.youtube.com/watch?v=Vc0WVNvGRao
