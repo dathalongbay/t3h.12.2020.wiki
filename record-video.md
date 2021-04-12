@@ -18,4 +18,4 @@
 ### ngày 19 : https://www.youtube.com/watch?v=A8GokjqIUgk
 ### ngày 20 : https://www.youtube.com/watch?v=Vc0WVNvGRao
 ### ngày 21 :
-### ngày 22 :
+### ngày 22 :https://youtu.be/ZXkDYdTCcD0
