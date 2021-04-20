@@ -19,3 +19,5 @@
 ### ngày 20 : https://www.youtube.com/watch?v=Vc0WVNvGRao
 ### ngày 21 : https://youtu.be/XepTUM6-lAU
 ### ngày 22 :https://youtu.be/ZXkDYdTCcD0
+### ngày 23 : https://youtu.be/BNd4PJgheOE
+### ngày 24 : https://youtu.be/M2wUaJRh6Bk
