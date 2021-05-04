@@ -21,5 +21,5 @@
 ### ngày 22 :https://youtu.be/ZXkDYdTCcD0
 ### ngày 23 : https://youtu.be/BNd4PJgheOE
 ### ngày 24 : https://youtu.be/M2wUaJRh6Bk
-### ngày 25 :
-### ngày 26 : 
+### ngày 25 : https://youtu.be/dqinEcWotZo
+### ngày 26 : https://youtu.be/3Pm1RYsSLCg
