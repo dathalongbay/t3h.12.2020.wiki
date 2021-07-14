@@ -30,9 +30,10 @@ hoclaravel7x :
 project mẫu 👍 https://github.com/dathalongbay/laravel7xcrud
 project đã nén full 👍 https://github.com/dathalongbay/laravel7xshop
 send mail : https://github.com/dathalongbay/laremail
-Xác thực và phần quyền trong laravel 8 👍 
+Xác thực và phần quyền trong laravel 8 👍 https://github.com/dathalongbay/laratrust
 ```
 
 ```
 all record video xem lại :
+https://github.com/dathalongbay/t3h.12.2020/wiki/record-video
 ```
