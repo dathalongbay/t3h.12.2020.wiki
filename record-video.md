@@ -23,3 +23,6 @@
 ### ngày 24 : https://youtu.be/M2wUaJRh6Bk
 ### ngày 25 : https://youtu.be/dqinEcWotZo
 ### ngày 26 : https://youtu.be/3Pm1RYsSLCg
+
+### 39 : https://www.youtube.com/watch?v=UqWCJsjAFF0
+### 40 : https://www.youtube.com/watch?v=_cDYzDVqy18
