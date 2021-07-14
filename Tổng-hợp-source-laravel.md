@@ -34,6 +34,10 @@ Xác thực và phần quyền trong laravel 8 👍 https://github.com/dathalong
 ```
 
 ```
+Video giải thích toàn bộ source code mẫu 👍 
+```
+
+```
 all record video xem lại :
 https://github.com/dathalongbay/t3h.12.2020/wiki/record-video
 ```
