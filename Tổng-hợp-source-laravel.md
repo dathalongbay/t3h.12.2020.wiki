@@ -26,7 +26,11 @@ https://webcoban.vn/javascript/tai-lieu-hoc-javascript
 
 ```
 đồ án mẫu :
-
+hoclaravel7x : 
+project mẫu 👍 
+project đã nén full 👍 
+send mail : https://github.com/dathalongbay/laremail
+Xác thực và phần quyền trong laravel 8 👍 
 ```
 
 ```
