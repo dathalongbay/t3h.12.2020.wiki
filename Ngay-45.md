@@ -38,6 +38,18 @@ https://www.itsolutionstuff.com/category/laravelexample.html
 https://www.w3schools.com/mysql/mysql_datatypes.asp
 https://webcoban.vn/mysql/right-join-trong-mysql
 https://webcoban.vn/jquery/tai-lieu-hoc-jquery
-
+https://phptherightway.com/
+tiêu chuẩn viết code : https://www.php-fig.org/psr/
+https://viblo.asia/p/psr-0-vs-psr-4-cac-chuan-autoload-file-924lJDjNKPM
+https://viblo.asia/p/php-autoloading-psr4-and-composer-V3m5Wy0QZO7
+https://www.innofied.com/top-10-laravel-best-practices/
+https://github.com/alexeymezenin/laravel-best-practices
+https://viblo.asia/p/design-pattern-trong-php-phan-1-wpVYRPWLv4ng
+https://refactoring.guru/design-patterns/php
+https://viblo.asia/p/repository-pattern-trong-laravel-gGJ59jPaKX2
+https://viblo.asia/p/trien-khai-repository-trong-laravel-m68Z0x6MZkG
+https://viblo.asia/p/su-dung-service-layer-va-repository-trong-laravel-bJzKmw4Dl9N
+https://dev.to/jsf00/implement-crud-with-laravel-service-repository-pattern-1dkl
+https://github.com/nWidart/laravel-modules  ( laravel multi module ) 
 ```
 
