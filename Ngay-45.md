@@ -29,3 +29,9 @@ https://infinityfree.net/
  https://id.heroku.com/login
 ```
 
+# Tài liệu tham khảo :
+```
+https://toidicode.com/series/php-huong-doi-tuong
+https://toidicode.com/series/hoc-laravel
+```
+
