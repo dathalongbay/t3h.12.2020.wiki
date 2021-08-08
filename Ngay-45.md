@@ -51,5 +51,9 @@ https://viblo.asia/p/trien-khai-repository-trong-laravel-m68Z0x6MZkG
 https://viblo.asia/p/su-dung-service-layer-va-repository-trong-laravel-bJzKmw4Dl9N
 https://dev.to/jsf00/implement-crud-with-laravel-service-repository-pattern-1dkl
 https://github.com/nWidart/laravel-modules  ( laravel multi module ) 
+https://viblo.asia/p/restful-api-trong-laravel-cho-nguoi-moi-bat-dau-ByEZkNaqKQ0
+https://viblo.asia/p/tim-hieu-va-xay-dung-restful-api-voi-laravel-5-maGK7kJxKj2
+https://viblo.asia/p/tim-hieu-va-xay-dung-restful-api-voi-laravel-5-maGK7kJxKj2
+https://codelearn.io/sharing/xay-dung-restful-api-voi-laravel
 ```
 
