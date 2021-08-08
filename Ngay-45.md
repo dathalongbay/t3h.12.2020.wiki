@@ -57,3 +57,9 @@ https://viblo.asia/p/tim-hieu-va-xay-dung-restful-api-voi-laravel-5-maGK7kJxKj2
 https://codelearn.io/sharing/xay-dung-restful-api-voi-laravel
 ```
 
+# VUEJS
+```
+https://toidicode.com/series/hoc-vuejs-co-ban
+https://vi.vuejs.org/v2/guide/
+```
+
