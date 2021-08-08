@@ -6,4 +6,9 @@
 
 ```
 . master => develop => feature/product-crud 
+
+git@gitlab.com:dathalongbay/gitlab.git
+
+https://gitlab.com/dathalongbay/gitlab.git
 ```
+
