@@ -35,5 +35,6 @@ https://toidicode.com/series/php-huong-doi-tuong
 https://toidicode.com/series/hoc-laravel
 https://allaravel.com/series/hoc-laravel-tu-a-den-z-mien-phi
 https://www.itsolutionstuff.com/category/laravelexample.html
+https://www.w3schools.com/mysql/mysql_datatypes.asp
 ```
 
