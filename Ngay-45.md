@@ -1,3 +1,5 @@
+# GIT
+
 ### Nhánh master ( nhánh main ) : Nhánh sản phẩm phát hành production
 ### Nhánh develop ( nhánh phát triển )
 ### Nhóm Nhánh feature ( các chức năng ) 
@@ -19,5 +21,11 @@ vd : git chechout -b abc main
 đọc thêm :
 https://evotek.vn/vi/tro-thanh-fullstack-developer/mo-hinh-luong-quy-trinh-git-hieu-qua/
 https://backlog.com/git-tutorial/vn/intro/intro1_1.html
+```
+
+# Deploy
+```
+https://infinityfree.net/
+ https://id.heroku.com/login
 ```
 
