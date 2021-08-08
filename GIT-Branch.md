@@ -15,5 +15,9 @@ câu lệnh : git branch kiểm tra xem có bao nhiêu nhánh và đang ở nhá
 câu lệnh : git checkout tên_nhánh vd git checkout main
 câu lệnh : vừa chuyển nhánh vừa tạo ra 1 nhánh mới : git checkout -b tên_nhanh_moi ten_nhanh_cu
 vd : git chechout -b abc main
+
+đọc thêm :
+https://evotek.vn/vi/tro-thanh-fullstack-developer/mo-hinh-luong-quy-trinh-git-hieu-qua/
+https://backlog.com/git-tutorial/vn/intro/intro1_1.html
 ```
 
